@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Normalização de Trabalhos Acadêmicos - CEFET-MG</title>
+    <!-- Carregamento do Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuração da fonte Inter */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #eef2f6; /* Fundo suave */
+        }
+        /* Cor primária do CEFET-MG (azul escuro) */
+        .color-primary { color: #0b3d91; }
+        .bg-primary { background-color: #0b3d91; }
+        /* Cor de destaque (amarelo) */
+        .border-accent { border-color: #ffc300; }
+
+        /* Estilos de título de seção principal (Capítulos) */
+        .chapter-header {
+            border-left: 6px solid #ffc300;
+            padding-left: 1.2rem;
+            margin-bottom: 2rem;
+            color: #0b3d91;
+            font-weight: 800;
+            font-size: 2.5rem; 
+            line-height: 2.75rem;
+            margin-top: 3rem;
+            padding-top: 1rem;
+        }
+        
+        /* Estilos para Tabela ABNT */
+        .abnt-table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .abnt-table th, .abnt-table td {
+            padding: 0.75rem;
+            text-align: left;
+            border: 1px solid #d1d5db;
+        }
+        .abnt-table th {
+            background-color: #0b3d91;
+            color: white;
+            font-weight: 600;
+        }
+
+        /* Estilo para Citação Longa (Bloco) */
+        .citacao-longa {
+            margin-left: 4cm; /* Recuo de 4cm */
+            font-size: 0.9rem; /* Tamanho 10 */
+            line-height: 1.0; /* Espaçamento simples */
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+            padding: 0.5rem 0.75rem;
+            border-left: 4px solid #ffc300;
+            background-color: #fafafa;
+            text-align: justify;
+        }
+        
+        /* Destaque em negrito obrigatório em referências */
+        .referencia-titulo {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Capa / Header Principal -->
+    <header class="bg-primary text-white shadow-xl mb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+            <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight mb-4">
+                MANUAL DE NORMALIZAÇÃO
+            </h1>
+            <p class="text-3xl font-light mb-8">DE TRABALHOS ACADÊMICOS</p>
+            <p class="text-xl font-medium border-t border-b border-yellow-400 inline-block py-2 px-6">CENTRO FEDERAL DE EDUCAÇÃO TECNOLÓGICA DE MINAS GERAIS - CEFET-MG</p>
+            <p class="text-lg mt-4">2ª Edição | 2024</p>
+        </div>
+    </header>
+
+    <!-- Container Principal do Conteúdo -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 bg-white rounded-xl shadow-2xl">
+
+        <!-- Sumário Simples para Navegação -->
+        <section class="mb-12 p-6 border border-gray-200 rounded-lg bg-gray-50">
+            <h2 class="text-2xl font-bold color-primary mb-4">Sumário</h2>
+            <nav class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 text-sm">
+                <a href="#cap1" class="text-blue-600 hover:underline">1. Apresentação Gráfica (NBR 14724)</a>
+                <a href="#cap2" class="text-blue-600 hover:underline">2. Estrutura do Trabalho (NBR 14724)</a>
+                <a href="#cap3" class="text-blue-600 hover:underline">3. Numeração Progressiva (NBR 6024)</a>
+                <a href="#cap4" class="text-blue-600 hover:underline">4. Citações (NBR 10520)</a>
+                <a href="#cap5" class="text-blue-600 hover:underline">5. Referências (NBR 6023)</a>
+                <a href="#cap6" class="text-blue-600 hover:underline">6. Sumário (NBR 6027)</a>
+                <a href="#cap7" class="text-blue-600 hover:underline">7. Resumo (NBR 6028)</a>
+            </nav>
+        </section>
+
+        <!-- CAPÍTULO 1: APRESENTAÇÃO GRÁFICA (NBR 14724) -->
+        <section id="cap1" class="mb-16">
+            <h2 class="chapter-header">CAPÍTULO 1 – Apresentação Gráfica (NBR 14724:2011)</h2>
+            <p class="text-lg text-gray-700 mb-6">Este capítulo aborda as regras físicas e visuais para formatação de trabalhos.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-gray-700">
+                <!-- 1.1 Formato e Papel -->
+                <div class="p-4 border-l-4 border-accent bg-gray-50 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-bold color-primary mb-2">1.1 Formato</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-sm">
+                        <li>**Papel:** A4 ($21,0 \\text{ cm} \\times 29,7 \\text{ cm}$).</li>
+                        <li>**Cor:** Branca.</li>
+                        <li>**Impressão:** Frente e verso é opcional, mas se usada, deve seguir as margens espelho (ex: Esquerda $3 \\text{ cm}$ na frente, Direita $3 \\text{ cm}$ no verso).</li>
+                    </ul>
+                </div>
+                <!-- 1.2 Margens -->
+                <div class="p-4 border-l-4 border-accent bg-gray-50 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-bold color-primary mb-2">1.2 Margens</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-sm">
+                        <li>**Superior:** $3,0 \\text{ cm}$</li>
+                        <li>**Esquerda:** $3,0 \\text{ cm}$</li>
+                        <li>**Direita:** $2,0 \\text{ cm}$</li>
+                        <li>**Inferior:** $2,0 \\text{ cm}$</li>
+                    </ul>
+                </div>
+                <!-- 1.3 Fonte e Espaçamento -->
+                <div class="p-4 border-l-4 border-accent bg-gray-50 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-bold color-primary mb-2">1.3 Fonte e Espaçamento</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-sm">
+                        <li>**Fonte:** Times New Roman ou Arial.</li>
+                        <li>**Tamanho:** $12$ (corpo do texto) e $10$ (elementos menores).</li>
+                        <li>**Espaçamento:** $1,5$ (corpo do texto).</li>
+                        <li>**Recuo:** Primeira linha do parágrafo com $1,25 \\text{ cm}$.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 2: ESTRUTURA DO TRABALHO (NBR 14724) -->
+        <section id="cap2" class="mb-16">
+            <h2 class="chapter-header">CAPÍTULO 2 – Estrutura do Trabalho (NBR 14724:2011)</h2>
+            <p class="text-lg text-gray-700 mb-6">Detalhe dos três grupos de elementos que compõem o trabalho acadêmico.</p>
+
+            <div class="space-y-8">
+                <!-- 2.1 Elementos Pré-textuais -->
+                <div class="p-5 border rounded-lg shadow-md bg-yellow-50">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 border-b pb-2">2.1 Pré-textuais</h3>
+                    <p class="font-semibold text-sm mb-2">Incluem os elementos obrigatórios (Capa, Folha de Rosto, Folha de Aprovação, Sumário) e opcionais (Errata, Dedicatória, Listas).</p>
+                    <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                        <li>**Dedicatória / Agradecimentos / Epígrafe:** Localizados em folha separada, sem título e alinhados à direita.</li>
+                        <li>**Listas (Ilustrações, Tabelas, etc.):** Indicam a ordem e o número da página correspondente.</li>
+                        <li>**Resumo e Abstract:** Apresentados em folha separada, seguidos das palavras-chave.</li>
+                    </ul>
+                </div>
+
+                <!-- 2.2 Elementos Textuais -->
+                <div class="p-5 border rounded-lg shadow-md bg-blue-50">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 border-b pb-2">2.2 Textuais</h3>
+                    <p class="font-semibold text-sm mb-2">Parte que expõe o conteúdo principal do trabalho, organizada em seções:</p>
+                    <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                        <li>**Introdução:** Apresentação da delimitação do tema, justificativa, objetivos e metodologia.</li>
+                        <li>**Desenvolvimento:** Revisão de literatura, métodos e resultados. É o corpo do trabalho, dividido em seções.</li>
+                        <li>**Conclusão (ou Considerações Finais):** Retoma os objetivos e o problema, apresentando a síntese dos resultados.</li>
+                    </ul>
+                </div>
+
+                <!-- 2.3 Elementos Pós-textuais -->
+                <div class="p-5 border rounded-lg shadow-md bg-green-50">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 border-b pb-2">2.3 Pós-textuais</h3>
+                    <p class="font-semibold text-sm mb-2">Elementos que complementam o trabalho, sendo o único obrigatório a Referências.</p>
+                    <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                        <li>**Referências:** Lista em ordem alfabética única, com espaçamento simples interno e $1,5$ entre elas.</li>
+                        <li>**Glossário:** Lista alfabética de termos técnicos usados no texto.</li>
+                        <li>**Apêndice:** Documentos elaborados pelo próprio autor (Ex: Questionários, entrevistas). Identificados por letra maiúscula (APÊNDICE A, B...).</li>
+                        <li>**Anexo:** Documentos não elaborados pelo autor, mas que servem de apoio (Ex: Legislações, mapas). Identificados por letra maiúscula (ANEXO A, B...).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 3: NUMERAÇÃO PROGRESSIVA (NBR 6024) -->
+        <section id="cap3" class="mb-16">
+            <h2 class="chapter-header">CAPÍTULO 3 – Numeração Progressiva (NBR 6024:2012)</h2>
+            <p class="text-lg text-gray-700 mb-6">Define a hierarquia e o formato dos títulos das seções.</p>
+
+            <table class="abnt-table text-sm">
+                <thead>
+                    <tr>
+                        <th class="w-1/4">Nível</th>
+                        <th class="w-1/4">Exemplo</th>
+                        <th class="w-1/4">Formato (Caixa)</th>
+                        <th class="w-1/4">Destaque</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1ª Seção (Primária)</td><td>$1$ INTRODUÇÃO</td><td>Caixa Alta</td><td>Negrito</td></tr>
+                    <tr><td>2ª Seção (Secundária)</td><td>$1.1$ Contextualização histórica</td><td>Apenas primeira letra alta</td><td>Negrito</td></tr>
+                    <tr><td>3ª Seção (Terciária)</td><td>$1.1.1$ O cenário do mercado</td><td>Apenas primeira letra alta</td><td>Sem negrito (Normal)</td></tr>
+                    <tr><td>4ª Seção (Quaternária)</td><td>$1.1.1.1$ Tendências atuais</td><td>Apenas primeira letra alta</td><td>Sem negrito (Normal)</td></tr>
+                    <tr><td>5ª Seção (Quinária)</td><td>$1.1.1.1.1$ Impacto do crescimento</td><td>Apenas primeira letra alta</td><td>Sem negrito (Normal)</td></tr>
+                </tbody>
+            </table>
+            
+            <ul class="list-disc list-inside ml-4 text-sm space-y-1 mt-4 p-3 bg-gray-100 rounded">
+                <li>O indicativo numérico deve ser alinhado à esquerda.</li>
+                <li>Não se usa ponto, hífen ou traço entre o número e o título.</li>
+                <li>Elementos pós-textuais (REFERÊNCIAS, ANEXOS, etc.) não recebem numeração.</li>
+            </ul>
+        </section>
+
+        <!-- CAPÍTULO 4: CITAÇÕES (NBR 10520) -->
+        <section id="cap4" class="mb-16">
+            <h2 class="chapter-header">CAPÍTULO 4 – Citações (NBR 10520:2023)</h2>
+            <p class="text-lg text-gray-700 mb-6">O sistema **Autor-Data** é o obrigatório. Detalhes sobre cada tipo de citação.</p>
+
+            <div class="space-y-6 text-gray-700">
+                <!-- 4.1 Citação Direta (Literal) -->
+                <div class="p-4 bg-yellow-50 border-l-4 border-yellow-500 rounded-r-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">4.1 Citação Direta (Curta e Longa)</h3>
+                    <p class="mb-2 text-sm italic">Reprodução textual fiel. **Página ou localização obrigatória.**</p>
+                    <ul class="list-disc list-inside ml-4 space-y-2 text-sm">
+                        <li>**Curta (até 3 linhas):** Inserida no parágrafo, entre aspas. Ex: O autor afirma que "a tecnologia deve ser ferramenta, e não obstáculo" (**SANTOS, 2024, p. 18**).</li>
+                        <li>**Longa (mais de 3 linhas):** Em parágrafo próprio, com recuo de $4 \\text{ cm}$ da margem esquerda, tamanho 10 e espaçamento simples.</li>
+                    </ul>
+                </div>
+
+                <!-- 4.2 Citação Indireta e Múltiplos Autores -->
+                <div class="p-4 bg-blue-50 border-l-4 border-blue-500 rounded-r-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">4.2 Outros Tipos</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-2 text-sm">
+                        <li>**Indireta:** Paráfrase. Página opcional. Ex: Segundo **Machado (2020)**, a crise econômica afetou majoritariamente o setor de serviços.</li>
+                        <li>**2 ou 3 Autores:** Use ponto e vírgula. Ex: (**LIMA; COSTA, 2021**).</li>
+                        <li>**Mais de 3 Autores:** Citar o primeiro seguido de **et al.** Ex: (**FERREIRA et al., 2023**).</li>
+                        <li>**Citação de Citação (`apud`):** Usada para citar fonte que você não leu. Ex: O desenvolvimento sustentável é prioridade (**SOARES, 2018 apud SILVA, 2022, p. 50**).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CAPÍTULO 5: REFERÊNCIAS (NBR 6023) -->
+        <section id="cap5" class="mb-16">
+            <h2 class="chapter-header">CAPÍTULO 5 – Referências (NBR 6023:2018)</h2>
+            <p class="text-lg text-gray-700 mb-6">Regras de catalogação para diversos tipos de documentos. **O destaque obrigatório é no TÍTULO da obra.**</p>
+            
+            <div class="space-y-6 text-gray-700">
+                
+                <!-- 5.1 Monografias no todo -->
+                <div class="p-4 border rounded-lg shadow-sm bg-gray-50">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">5.1 Livro ou Monografia (no todo)</h3>
+                    <p class="font-mono text-sm bg-gray-100 p-2 rounded">
+                        AUTOR(ES). <span class="referencia-titulo">Título: subtítulo</span>. Edição. Local: Editora, Ano.
+                    </p>
+                    <p class="font-mono text-xs mt-1">EX: RIBEIRO, Maria. <span class="referencia-titulo">Engenharia de software moderna</span>. São Paulo: Atlas, 2023.</p>
+                </div>
+
+                <!-- 5.2 Parte de Monografia (Capítulo) -->
+                <div class="p-4 border rounded-lg shadow-sm bg-gray-50">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">5.2 Capítulo de Livro ou Parte</h3>
+                    <p class="font-mono text-sm bg-gray-100 p-2 rounded">
+                        AUTOR(ES) DA PARTE. Título da parte. In: AUTOR(ES) DO LIVRO. <span class="referencia-titulo">Título do livro</span>. Local: Editora, Ano. p. inicial-final.
+                    </p>
+                    <p class="font-mono text-xs mt-1">EX: COSTA, Ana. Metodologias ágeis. In: FERREIRA, João. <span class="referencia-titulo">Gestão de projetos</span>. Rio de Janeiro: FGV, 2022. p. 40-60.</p>
+                </div>
+
+                <!-- 5.3 Artigo de Periódico -->
+                <div class="p-4 border rounded-lg shadow-sm bg-gray-50">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">5.3 Artigo de Periódico</h3>
+                    <p class="font-mono text-sm bg-gray-100 p-2 rounded">
+                        AUTOR(ES). Título do artigo. <span class="referencia-titulo">Título do Periódico</span>, Local, v. [vol], n. [núm], p. [pags], mês abreviado. ano.
+                    </p>
+                    <p class="font-mono text-xs mt-1">EX: SILVA, P. O desenvolvimento do aluno. <span class="referencia-titulo">Cadernos de Pesquisa</span>, Belo Horizonte, v. 20, n. 1, p. 1-15, jan. 2024.</p>
+                </div>
+                
+                <!-- 5.4 Tese, Dissertação, TCC -->
+                <div class="p-4 border rounded-lg shadow-sm bg-gray-50">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">5.4 Tese, Dissertação e TCC</h3>
+                    <p class="font-mono text-sm bg-gray-100 p-2 rounded">
+                        AUTOR. <span class="referencia-titulo">Título: subtítulo</span>. Ano. Total de folhas. (Grau e área) – Instituição, Local, Ano.
+                    </p>
+                    <p class="font-mono text-xs mt-1">EX: MATOS, A. <span class="referencia-titulo">Modelagem de sistemas embarcados</span>. 2020. 150 f. Dissertação (Mestrado em Computação) – CEFET-MG, Belo Horizonte, 2020.</p>
+                </div>
+                
+                <!-- 5.5 Documentos em Meio Eletrônico (Online) -->
+                <div class="p-4 border rounded-lg shadow-sm bg-gray-50">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">5.5 Documentos Online (Websites, E-books)</h3>
+                    <p class="font-mono text-sm bg-gray-100 p-2 rounded break-all">
+                        AUTOR. <span class="referencia-titulo">Título</span>. Ano. Disponível em: &lt;URL&gt;. Acesso em: dia, mês abreviado. ano.
+                    </p>
+                    <p class="font-mono text-xs mt-1 break-all">EX: GOVERNO DE MINAS GERAIS. <span class="referencia-titulo">Regras para contratação pública</span>. 2023. Disponível em: &lt;https://mg.gov.br/regras/contratacao&gt;. Acesso em: 10 jun. 2024.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 6: SUMÁRIO (NBR 6027) -->
+        <section id="cap6" class="mb-16">
+            <h2 class="chapter-header">CAPÍTULO 6 – Sumário (NBR 6027:2012)</h2>
+            <p class="text-lg text-gray-700 mb-6">As regras para a apresentação do Sumário são rigorosas. Deve ser a última coisa a ser elaborada.</p>
+            
+            <div class="p-5 border rounded-lg shadow-md bg-gray-100 text-gray-800">
+                <ul class="list-disc list-inside ml-4 space-y-2 text-sm">
+                    <li>**Localização:** Último elemento pré-textual.</li>
+                    <li>**Título:** Deve ser a palavra **SUMÁRIO**, centralizada e em caixa alta.</li>
+                    <li>**Estrutura:** Deve apresentar a enumeração das divisões, seções e outras partes do trabalho, na mesma ordem e grafia em que aparecem no texto, com a indicação da página inicial.</li>
+                    <li>**Alinhamento:** Os títulos devem ser alinhados à esquerda; os números das páginas, à direita.</li>
+                    <li>**Referências a $6$ ou mais seções:** Recomenda-se listar apenas até a seção quinária (cinco níveis).</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- CAPÍTULO 7: RESUMO (NBR 6028) -->
+        <section id="cap7" class="mb-16">
+            <h2 class="chapter-header">CAPÍTULO 7 – Resumo (NBR 6028:2021)</h2>
+            <p class="text-lg text-gray-700 mb-6">Instruções para a elaboração do Resumo e do Resumo em Língua Estrangeira (Abstract).</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-700">
+                <div class="p-5 border rounded-lg shadow-md bg-yellow-50">
+                    <h3 class="text-xl font-bold color-primary mb-3">7.1 Conteúdo e Formato</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-2 text-sm">
+                        <li>**Natureza:** Deve ser um texto conciso, composto por uma sequência de frases e não de enumeração de tópicos.</li>
+                        <li>**Recuo:** O Resumo deve ser alinhado à esquerda.</li>
+                        <li>**Extensão (TCC/Dissertação/Tese):** Deve ter entre 150 e 500 palavras.</li>
+                        <li>**Verbo:** Deve ser redigido na voz ativa e na terceira pessoa.</li>
+                    </ul>
+                </div>
+                <div class="p-5 border rounded-lg shadow-md bg-yellow-50">
+                    <h3 class="text-xl font-bold color-primary mb-3">7.2 Palavras-chave</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-2 text-sm">
+                        <li>**Localização:** Vêm logo abaixo do Resumo.</li>
+                        <li>**Separação:** Devem ser separadas por ponto final e iniciadas com letra maiúscula.</li>
+                        <li>**Quantidade:** Recomenda-se entre 3 e 5 palavras-chave.</li>
+                        <li>**Resumo em Língua Estrangeira:** Deve seguir as mesmas regras do Resumo em Português (Ex: Abstract seguido de Keywords).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANEXOS COMUNS -->
+        <hr class="my-10 border-gray-300">
+
+        <!-- APÊNDICES/ANEXOS (Simplificado) -->
+        <section id="anexos-regras" class="mb-16">
+            <h2 class="chapter-header text-3xl">ANEXOS e APÊNDICES</h2>
+            <p class="text-lg text-gray-700 mb-6">Regras de formatação para materiais complementares.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-700">
+                <div class="p-5 border rounded-lg shadow-md bg-gray-50">
+                    <h3 class="text-xl font-bold color-primary mb-3">ANEXO (Documento de Terceiros)</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-2 text-sm">
+                        <li>Identificação: **ANEXO A – TÍTULO DO ANEXO**. (Centralizado, em caixa alta e negrito).</li>
+                        <li>Alinhamento: Centralizado.</li>
+                        <li>Tipo: Legislação, mapa, fotografia, etc., de autoria de terceiros.</li>
+                    </ul>
+                </div>
+                <div class="p-5 border rounded-lg shadow-md bg-gray-50">
+                    <h3 class="text-xl font-bold color-primary mb-3">APÊNDICE (Documento do Autor)</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-2 text-sm">
+                        <li>Identificação: **APÊNDICE A – TÍTULO DO APÊNDICE**. (Centralizado, em caixa alta e negrito).</li>
+                        <li>Alinhamento: Centralizado.</li>
+                        <li>Tipo: Questionários, entrevistas, roteiros, modelos criados pelo próprio autor.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANEXO C: Abreviaturas Comuns (completo) -->
+        <section id="anexo-c" class="mb-16">
+            <h2 class="chapter-header text-3xl">ANEXO C – Abreviaturas Comuns</h2>
+            <p class="text-gray-700 mb-4">Abreviaturas utilizadas em referências e notas de rodapé.</p>
+            <div class="overflow-x-auto shadow-xl rounded-lg">
+                <table class="min-w-full abnt-table">
+                    <thead>
+                        <tr>
+                            <th class="w-1/3">Abreviatura</th>
+                            <th class="w-2/3">Significado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>atual.</td><td>atualizado</td></tr>
+                        <tr><td>aum.</td><td>aumentado</td></tr>
+                        <tr><td>cap.</td><td>capítulo</td></tr>
+                        <tr><td>color.</td><td>colorido</td></tr>
+                        <tr><td>comp.</td><td>compilador</td></tr>
+                        <tr><td>coord.</td><td>coordenador</td></tr>
+                        <tr><td>ed.</td><td>edição, editor</td></tr>
+                        <tr><td>ed.</td><td>editora</td></tr>
+                        <tr><td>Ed. fac-sim.</td><td>edição fac-similar</td></tr>
+                        <tr><td>et al.</td><td>et alii (e outros)</td></tr>
+                        <tr><td>f.</td><td>folha</td></tr>
+                        <tr><td>il.</td><td>Ilustração</td></tr>
+                        <tr><td>n.</td><td>número</td></tr>
+                        <tr><td>org.</td><td>organizador(es)</td></tr>
+                        <tr><td>p.</td><td>página</td></tr>
+                        <tr><td>p & b</td><td>preto e branco</td></tr>
+                        <tr><td>pt.</td><td>Parte</td></tr>
+                        <tr><td>rev.</td><td>revisada</td></tr>
+                        <tr><td>s. l.</td><td>sine loco (sem local)</td></tr>
+                        <tr><td>s. n.</td><td>sine nomine (sem nome de editora)</td></tr>
+                        <tr><td>son.</td><td>sonoro</td></tr>
+                        <tr><td>Supl.</td><td>suplemento</td></tr>
+                        <tr><td>t.</td><td>tomo</td></tr>
+                        <tr><td>v.</td><td>volume</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="text-center mt-16 pt-8 border-t border-gray-300 text-gray-500 text-sm">
+            <p>Este manual foi estruturado para refletir integralmente as normas da ABNT aplicáveis aos trabalhos do CEFET-MG, baseado na estrutura completa de sete capítulos.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
