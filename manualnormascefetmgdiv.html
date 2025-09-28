@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Normalização ABNT CEFET-MG Online</title>
+    <!-- Carregamento do Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuração da fonte Inter */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Fundo muito suave */
+            scroll-behavior: smooth;
+        }
+        /* Cores CEFET-MG */
+        .color-primary { color: #0b3d91; }
+        .bg-primary { background-color: #0b3d91; }
+        .border-accent { border-color: #ffc300; }
+
+        /* Estilos de título de seção principal (Capítulos) */
+        .chapter-header {
+            border-left: 8px solid #ffc300;
+            padding-left: 1.5rem;
+            margin-bottom: 2rem;
+            color: #0b3d91;
+            font-weight: 800;
+            font-size: 2.5rem; 
+            line-height: 2.75rem;
+            margin-top: 3rem;
+            padding-top: 1rem;
+        }
+
+        /* Estilo para Citação Longa (Bloco) */
+        .citacao-longa {
+            /* Simula o recuo de 4cm, tamanho 10 e espaçamento simples */
+            margin-left: 4rem; 
+            font-size: 0.875rem; /* text-sm */
+            line-height: 1.0; 
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+            padding: 0.75rem;
+            border-left: 4px solid #0b3d91;
+            background-color: #f0f4f8;
+            text-align: justify;
+            border-radius: 0 0.5rem 0.5rem 0;
+        }
+
+        /* Destaque em negrito obrigatório em referências */
+        .referencia-titulo {
+            font-weight: bold;
+        }
+        
+        /* Estilos da Sidebar (Menu Fixo) */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 280px;
+            height: 100vh;
+            overflow-y: auto;
+            z-index: 50;
+        }
+        .main-content {
+            margin-left: 280px; /* Offset para o conteúdo principal */
+        }
+
+        /* Responsividade: Ocultar sidebar em telas menores e ajustar o layout */
+        @media (max-width: 1024px) {
+            .sidebar {
+                display: none; /* Oculta a sidebar em telas menores */
+            }
+            .main-content {
+                margin-left: 0;
+                padding-top: 6rem; /* Adiciona padding para o menu móvel */
+            }
+            .mobile-nav-bar {
+                display: block;
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                z-index: 50;
+            }
+        }
+        @media (min-width: 1025px) {
+            .mobile-nav-bar {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- 1. BARRA DE NAVEGAÇÃO MÓVEL (Para telas pequenas) -->
+    <div class="mobile-nav-bar bg-primary shadow-lg p-3 lg:hidden">
+        <button id="mobile-menu-button" class="text-white text-xl font-semibold focus:outline-none">
+            ☰ Sumário
+        </button>
+        <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 bg-primary shadow-xl rounded-b-lg p-4 space-y-2">
+            <!-- Os links serão populados pelo JS do Sumário -->
+        </div>
+    </div>
+
+    <!-- 2. SIDEBAR FIXA (Para telas grandes) -->
+    <aside class="sidebar bg-white border-r border-gray-200 shadow-xl p-6 hidden lg:block">
+        <h2 class="text-2xl font-extrabold color-primary mb-6 border-b pb-2">Manual ABNT CEFET-MG</h2>
+        <h3 class="text-lg font-semibold text-gray-700 mb-4">Sumário dos Capítulos</h3>
+        <nav class="space-y-3" id="sidebar-nav">
+            <!-- Links de navegação dos Capítulos -->
+        </nav>
+    </aside>
+
+    <!-- 3. CONTEÚDO PRINCIPAL -->
+    <main class="main-content max-w-4xl mx-auto lg:max-w-7xl lg:mx-0 lg:ml-80 px-4 sm:px-6 py-8">
+
+        <!-- Header do Conteúdo -->
+        <header class="bg-primary text-white shadow-xl mb-10 p-8 rounded-lg">
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-2">
+                MANUAL DE NORMALIZAÇÃO
+            </h1>
+            <p class="text-2xl font-light">Guia Completo de Trabalhos Acadêmicos (ABNT/CEFET-MG)</p>
+        </header>
+
+        <!-- CAPÍTULO 1: APRESENTAÇÃO GRÁFICA (NBR 14724) -->
+        <section id="cap1" class="mb-16">
+            <h2 class="chapter-header">1. Apresentação Gráfica (NBR 14724:2011)</h2>
+            <p class="text-lg text-gray-700 mb-6">Este capítulo aborda as regras físicas e visuais para formatação de trabalhos.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-gray-700">
+                <div class="p-4 border-l-4 border-accent bg-gray-50 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-bold color-primary mb-2">1.1 Formato e Papel</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-sm">
+                        <li>Papel: A4 (21cm x 29,7).</li>
+                        <li>Cor: Branca.</li>
+                        <li>Impressão: Frente e verso é opcional, mas deve seguir as margens espelho.</li>
+                    </ul>
+                </div>
+                <div class="p-4 border-l-4 border-accent bg-gray-50 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-bold color-primary mb-2">1.2 Margens</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-sm">
+                        <li>**Superior/Esquerda:** $3,0 \\text{ cm}$</li>
+                        <li>**Direita/Inferior:** $2,0 \\text{ cm}$</li>
+                    </ul>
+                </div>
+                <div class="p-4 border-l-4 border-accent bg-gray-50 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-bold color-primary mb-2">1.3 Fonte e Espaçamento</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-sm">
+                        <li>**Fonte:** Times New Roman ou Arial.</li>
+                        <li>**Tamanho:** $12$ (corpo) e $10$ (elementos menores).</li>
+                        <li>**Espaçamento:** $1,5$ (corpo) e Recuo $1,25 \\text{ cm}$ na $1^\\text{a}$ linha.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 2: ESTRUTURA DO TRABALHO (NBR 14724) -->
+        <section id="cap2" class="mb-16">
+            <h2 class="chapter-header">2. Estrutura do Trabalho (NBR 14724:2011)</h2>
+            <p class="text-lg text-gray-700 mb-6">Detalhe dos três grupos de elementos que compõem o trabalho acadêmico.</p>
+
+            <div class="space-y-8">
+                <div class="p-5 border rounded-lg shadow-md bg-yellow-50">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 border-b pb-2">2.1 Pré-textuais (Obrigatórios)</h3>
+                    <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                        <li>Capa, Folha de Rosto, Folha de Aprovação, **Sumário**.</li>
+                        <li>Resumo e Abstract (na língua estrangeira).</li>
+                    </ul>
+                </div>
+                <div class="p-5 border rounded-lg shadow-md bg-blue-50/20">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 border-b pb-2">2.2 Textuais</h3>
+                    <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                        <li>Introdução, Desenvolvimento (corpo do trabalho) e Conclusão.</li>
+                    </ul>
+                </div>
+                <div class="p-5 border rounded-lg shadow-md bg-green-50/20">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 border-b pb-2">2.3 Pós-textuais (Obrigatório: Referências)</h3>
+                    <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                        <li>**Referências:** Lista alfabética única das fontes citadas.</li>
+                        <li>Apêndices (documentos do autor) e Anexos (documentos de terceiros).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 3: NUMERAÇÃO PROGRESSIVA (NBR 6024) -->
+        <section id="cap3" class="mb-16">
+            <h2 class="chapter-header">3. Numeração Progressiva (NBR 6024:2012)</h2>
+            <p class="text-lg text-gray-700 mb-6">Define a hierarquia e o formato dos títulos das seções.</p>
+
+            <div class="overflow-x-auto shadow-xl rounded-lg">
+                <table class="min-w-full abnt-table">
+                    <thead>
+                        <tr><th>Nível</th><th>Exemplo</th><th>Formato</th><th>Destaque</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1ª Seção</td><td>$1$ INTRODUÇÃO</td><td>Caixa Alta</td><td>Negrito</td></tr>
+                        <tr><td>2ª Seção</td><td>$1.1$ Contextualização histórica</td><td>Apenas $1^\\text{a}$ letra alta</td><td>Negrito</td></tr>
+                        <tr><td>3ª Seção</td><td>$1.1.1$ O cenário do mercado</td><td>Apenas $1^\\text{a}$ letra alta</td><td>Normal</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <p class="mt-4 text-sm p-3 bg-indigo-50 rounded">
+                **Regra:** Não se usa ponto final após o número nem entre o número e o título (Ex: $1.1$ Título).
+            </p>
+        </section>
+
+        <!-- CAPÍTULO 4: CITAÇÕES (NBR 10520) -->
+        <section id="cap4" class="mb-16">
+            <h2 class="chapter-header">4. Citações (NBR 10520:2023)</h2>
+            <p class="text-lg text-gray-700 mb-6">O sistema **Autor-Data** é o obrigatório. A página é essencial em citações diretas.</p>
+
+            <div class="space-y-6 text-gray-700">
+                <div class="p-4 bg-yellow-100 border-l-4 border-yellow-500 rounded-r-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">4.1 Citação Direta</h3>
+                    <p class="mb-2 text-sm italic">Reprodução textual fiel. **Página obrigatória.**</p>
+                    <p class="text-sm">
+                        **Curta (até 3 linhas):** Inserida no texto, entre aspas. Ex: "O controle de qualidade deve ser revisto" (**SANTOS, 2024, p. 115**).
+                    </p>
+                    <p class="font-bold text-sm mt-3">Longa (mais de 3 linhas): Recuo de $4 \\text{ cm}$, tamanho 10, espaçamento simples.</p>
+                    <blockquote class="citacao-longa">
+                        A tecnologia de nanoestrutura, quando aplicada em ambientes de baixa pressão e alta temperatura, exige que o controle de qualidade seja revisto e validado por um segundo observador, garantindo a fidelidade dos dados obtidos. (SANTOS, 2024, p. 115).
+                    </blockquote>
+                </div>
+
+                <div class="p-4 bg-blue-100 border-l-4 border-blue-500 rounded-r-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">4.2 Citação Indireta e Múltiplos Autores</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-2 text-sm">
+                        <li>**Indireta:** Paráfrase. Página opcional. Ex: A crise econômica afetou o setor de serviços, segundo **Machado (2020)**.</li>
+                        <li>**Mais de 3 Autores:** Use **et al.** Ex: (**FERREIRA et al., 2023**).</li>
+                        <li>**Citação de Citação (`apud`):** Ex: Prioridade no desenvolvimento (**SOARES, 2018 apud SILVA, 2022**).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CAPÍTULO 5: REFERÊNCIAS (NBR 6023) -->
+        <section id="cap5" class="mb-16">
+            <h2 class="chapter-header">5. Referências (NBR 6023:2018)</h2>
+            <p class="text-lg text-gray-700 mb-6">Regras de catalogação. **O destaque obrigatório é no TÍTULO da obra (negrito).**</p>
+            
+            <div class="space-y-6 text-gray-700">
+                <div class="p-4 border rounded-lg shadow-sm bg-gray-50">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">5.1 Monografia (Livro/TCC/Tese)</h3>
+                    <p class="font-mono text-sm bg-gray-100 p-2 rounded">
+                        AUTOR(ES). <span class="referencia-titulo">Título: subtítulo</span>. Edição. Local: Editora/Instituição, Ano.
+                    </p>
+                    <p class="font-mono text-xs mt-1">EX: RIBEIRO, M. <span class="referencia-titulo">Engenharia de software moderna</span>. São Paulo: Atlas, 2023.</p>
+                </div>
+                <div class="p-4 border rounded-lg shadow-sm bg-gray-50">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">5.2 Artigo de Periódico</h3>
+                    <p class="font-mono text-sm bg-gray-100 p-2 rounded">
+                        AUTOR(ES). Título. <span class="referencia-titulo">Título do Periódico</span>, Local, v. [vol], n. [núm], p. [pags], mês abreviado. ano.
+                    </p>
+                    <p class="font-mono text-xs mt-1">EX: SILVA, P. O desenvolvimento do aluno. <span class="referencia-titulo">Cadernos de Pesquisa</span>, BH, v. 20, n. 1, p. 1-15, jan. 2024.</p>
+                </div>
+                <div class="p-4 border rounded-lg shadow-sm bg-gray-50">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">5.3 Documentos Online (Site)</h3>
+                    <p class="font-mono text-sm bg-gray-100 p-2 rounded break-all">
+                        AUTOR. <span class="referencia-titulo">Título</span>. Ano. Disponível em: &lt;URL&gt;. Acesso em: dia, mês abreviado. ano.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 6: SUMÁRIO (NBR 6027) -->
+        <section id="cap6" class="mb-16">
+            <h2 class="chapter-header">6. Sumário (NBR 6027:2012)</h2>
+            <p class="text-lg text-gray-700 mb-6">Regras para a apresentação do Sumário.</p>
+            
+            <div class="p-5 border rounded-lg shadow-md bg-gray-100 text-gray-800">
+                <ul class="list-disc list-inside ml-4 space-y-2 text-sm">
+                    <li>**Localização:** Último elemento pré-textual.</li>
+                    <li>**Título:** A palavra **SUMÁRIO**, centralizada e em caixa alta.</li>
+                    <li>**Estrutura:** Deve apresentar a enumeração das seções (na mesma ordem e grafia do texto) com a indicação da página inicial correspondente.</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- CAPÍTULO 7: RESUMO (NBR 6028) -->
+        <section id="cap7" class="mb-16">
+            <h2 class="chapter-header">7. Resumo (NBR 6028:2021)</h2>
+            <p class="text-lg text-gray-700 mb-6">Instruções para a elaboração do Resumo e do Abstract.</p>
+            
+            <div class="p-5 border rounded-lg shadow-md bg-yellow-50">
+                <ul class="list-disc list-inside ml-4 space-y-2 text-sm">
+                    <li>**Extensão (TCC/Dissertação/Tese):** Entre $150$ e $500$ palavras.</li>
+                    <li>**Redação:** Texto único, voz ativa e $3^\\text{a}$ pessoa do singular.</li>
+                    <li>**Palavras-chave:** De $3$ a $5$ palavras, separadas por ponto e com a $1^\\text{a}$ letra maiúscula (Ex: Palavra A. Palavra B. Palavra C.).</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ANEXO C: Abreviaturas Comuns -->
+        <section id="anexo-c" class="mb-16">
+            <h2 class="chapter-header text-3xl">ANEXO – Abreviaturas Comuns</h2>
+            <p class="text-gray-700 mb-4">Abreviaturas utilizadas em referências e notas de rodapé.</p>
+            <div class="overflow-x-auto shadow-xl rounded-lg">
+                <table class="min-w-full abnt-table">
+                    <thead>
+                        <tr><th class="w-1/3">Abreviatura</th><th class="w-2/3">Significado</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>atual.</td><td>atualizado</td></tr>
+                        <tr><td>et al.</td><td>et alii (e outros)</td></tr>
+                        <tr><td>p.</td><td>página</td></tr>
+                        <tr><td>s. l.</td><td>sine loco (sem local)</td></tr>
+                        <tr><td>s. n.</td><td>sine nomine (sem nome de editora)</td></tr>
+                        <tr><td>v.</td><td>volume</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center mt-16 pt-8 border-t border-gray-300 text-gray-500 text-sm">
+            <p>Este manual interativo reflete a estrutura de sete capítulos do Manual de Normalização CEFET-MG 2024.</p>
+        </footer>
+
+    </main>
+
+    <!-- 4. JAVASCRIPT para Interatividade e Navegação -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sidebarNav = document.getElementById('sidebar-nav');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const chapterHeaders = document.querySelectorAll('.chapter-header');
+            
+            // 1. Populando o Sumário (Sidebar e Mobile)
+            chapterHeaders.forEach(header => {
+                const id = header.parentElement.id; // Assume a section tem o ID
+                const text = header.textContent;
+                
+                // Link para Sidebar
+                const sidebarLink = document.createElement('a');
+                sidebarLink.href = `#${id}`;
+                sidebarLink.className = 'block p-2 text-sm font-medium text-gray-700 hover:bg-gray-100 rounded transition';
+                sidebarLink.textContent = text;
+                sidebarNav.appendChild(sidebarLink);
+
+                // Link para Menu Mobile
+                const mobileLink = document.createElement('a');
+                mobileLink.href = `#${id}`;
+                mobileLink.className = 'block p-2 text-sm font-medium text-white hover:bg-yellow-400 hover:text-gray-900 rounded transition';
+                mobileLink.textContent = text;
+                mobileLink.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden'); // Fecha o menu ao clicar
+                });
+                mobileMenu.appendChild(mobileLink);
+            });
+
+            // 2. Toggle do Menu Mobile
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // 3. Smooth Scroll (Embora scroll-behavior: smooth já esteja no CSS, este é um fallback/garantia)
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
